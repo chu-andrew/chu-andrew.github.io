@@ -6,7 +6,7 @@ export const PORTRAIT: { light: string; dark?: string } | undefined = {
 };
 
 export const LINKS = [
-  { label: "Email", href: "mailto:andrewchu@rice.edu" },
+  { label: "Email", href: "mailto:chu.andrew.h@gmail.com" },
   { label: "GitHub", href: "https://github.com/chu-andrew" },
   { label: "LinkedIn", href: "https://linkedin.com/in/~andrewchu" },
 ];
